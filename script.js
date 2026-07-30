@@ -2,6 +2,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const weddingDate = new Date(2026, 7, 2, 10, 0, 0);
   const audio = document.querySelector("#weddingAudio");
   const confettiLayer = document.querySelector("#confettiLayer");
+  const heroImage = document.querySelector("#heroImage");
+  const pageLoader = document.querySelector("#pageLoader");
   const fields = {
     days: document.querySelector("#days"),
     hours: document.querySelector("#hours"),
@@ -59,6 +61,16 @@ document.addEventListener("DOMContentLoaded", () => {
     link.click();
     link.remove();
     URL.revokeObjectURL(link.href);
+  }
+
+  function hideLoader() {
+    pageLoader?.classList.add("is-hidden");
+  }
+
+  function finishLoading() {
+    hideLoader();
+    launchConfetti();
+    playWeddingAudio();
   }
 
   function launchConfetti() {
@@ -144,6 +156,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateCountdown();
   setInterval(updateCountdown, 1000);
-  launchConfetti();
-  playWeddingAudio();
+
+  if (!heroImage || heroImage.complete) {
+    finishLoading();
+  } else {
+    heroImage.addEventListener(
+      "load",
+      () => {
+        finishLoading();
+      },
+      { once: true }
+    );
+    heroImage.addEventListener(
+      "error",
+      () => {
+        finishLoading();
+      },
+      { once: true }
+    );
+  }
 });

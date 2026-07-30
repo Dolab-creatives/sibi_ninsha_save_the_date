@@ -7,8 +7,30 @@
       name="description"
       content="Save the date for the wedding of Sibi Sheril and Ninsha on 02 August 2026 at P V R Metro Grand Convention Center."
     />
+    <meta name="theme-color" content="#073d2f" />
+    <meta name="application-name" content="Sibi & Ninsha" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sibi & Ninsha" />
+    <meta property="og:title" content="Sibi & Ninsha | Save the Date" />
+    <meta
+      property="og:description"
+      content="Save the date for Sibi Sheril and Ninsha on Sunday, 02 August 2026 at P V R Metro Grand Convention Center."
+    />
+    <meta property="og:image" content="assets/wedding-hero.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1747" />
+    <meta property="og:image:height" content="900" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sibi & Ninsha | Save the Date" />
+    <meta
+      name="twitter:description"
+      content="Save the date for Sibi Sheril and Ninsha on Sunday, 02 August 2026."
+    />
+    <meta name="twitter:image" content="assets/wedding-hero.png" />
     <title>Sibi & Ninsha | Save the Date</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,12 +40,22 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="loader" id="pageLoader" role="status" aria-live="polite">
+      <div class="loader__mark" aria-hidden="true">
+        <span>S</span>
+        <span>♥</span>
+        <span>N</span>
+      </div>
+      <p>Loading</p>
+    </div>
+
     <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
 
     <main class="page-shell">
       <section class="hero" aria-label="Wedding save the date">
         <img
           class="hero__image"
+          id="heroImage"
           src="assets/wedding-hero.png"
           alt="Elegant Muslim wedding stage with floral decor, lanterns, and a crescent motif"
         />
