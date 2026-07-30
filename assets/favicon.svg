@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="64" fill="#073d2f"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#c99b4d" stroke-width="4"/>
+  <text
+    x="34"
+    y="77"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="42"
+    font-weight="700"
+    fill="#fffaf1"
+  >S</text>
+  <text
+    x="64"
+    y="76"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="27"
+    font-weight="700"
+    fill="#c99b4d"
+  >♥</text>
+  <text
+    x="94"
+    y="77"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="42"
+    font-weight="700"
+    fill="#fffaf1"
+  >N</text>
+</svg>

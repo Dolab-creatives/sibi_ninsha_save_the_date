@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Save the date for the wedding of Sibi Sheril and Ninsha on 02 August 2026 at P V R Metro Grand Convention Center."
+    />
+    <title>Sibi & Ninsha | Save the Date</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <section class="hero" aria-label="Wedding save the date">
+        <img
+          class="hero__image"
+          src="assets/wedding-hero.png"
+          alt="Elegant Muslim wedding stage with floral decor, lanterns, and a crescent motif"
+        />
+        <div class="hero__shade"></div>
+
+        <nav class="topbar" aria-label="Wedding navigation">
+          <a class="brand" href="#home" aria-label="Sibi and Ninsha wedding home">
+            <span>S</span>
+            <span class="brand__heart" aria-hidden="true">♥</span>
+            <span>N</span>
+          </a>
+          <div class="topbar__links">
+            <a href="#date">Date</a>
+            <a href="#venue">Venue</a>
+            <a href="#calendar">Calendar</a>
+          </div>
+        </nav>
+
+        <div id="home" class="hero__content">
+          <p class="kicker">Save the Date</p>
+          <h1>
+            <span class="name-line">Sibi</span>
+            <span class="ampersand">&</span>
+            <span class="name-line">Ninsha</span>
+          </h1>
+          <p class="dua">In the name of Allah, the Most Gracious, the Most Merciful</p>
+          <div class="hero__details" id="date">
+            <time datetime="2026-08-02T10:00:00+05:30">Sunday, 02 August 2026</time>
+            <span aria-hidden="true"></span>
+            <p>P V R Metro Grand Convention Center</p>
+          </div>
+          <div class="hero__actions">
+            <button class="button button--primary" type="button" id="addReminder">
+              Add Reminder
+            </button>
+            <a
+              class="button button--ghost"
+              href="https://maps.app.goo.gl/QA3osbMfJrrSzY3e6"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View Venue
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="countdown-band" id="calendar" aria-label="Wedding countdown">
+        <div class="countdown-copy">
+          <p class="section-label">Counting Down</p>
+          <h2>Until the nikah celebration begins</h2>
+        </div>
+        <div class="countdown" role="timer" aria-live="polite">
+          <div>
+            <strong id="days">00</strong>
+            <span>Days</span>
+          </div>
+          <div>
+            <strong id="hours">00</strong>
+            <span>Hours</span>
+          </div>
+          <div>
+            <strong id="minutes">00</strong>
+            <span>Minutes</span>
+          </div>
+          <div>
+            <strong id="seconds">00</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="invitation" aria-label="Wedding invitation details">
+        <div class="invitation__text">
+          <p class="section-label">With Joyful Hearts</p>
+          <h2>Two families, one blessed beginning</h2>
+          <p>
+            We invite you to keep this date free as Sibi Sheril and Ninsha begin
+            their life together, surrounded by duas, family, and friends.
+          </p>
+        </div>
+        <img
+          class="invitation__image"
+          src="assets/wedding-detail.png"
+          alt="Brass wedding lanterns with ivory flowers and emerald silk"
+        />
+        <div class="date-card">
+          <p>August</p>
+          <strong>02</strong>
+          <span>2026</span>
+        </div>
+      </section>
+
+      <section class="venue" id="venue" aria-label="Venue information">
+        <div>
+          <p class="section-label">Venue</p>
+          <h2>P V R Metro Grand Convention Center</h2>
+          <p>
+            A graceful gathering for an unforgettable day. Please arrive with
+            your blessings and warm wishes.
+          </p>
+        </div>
+        <a
+          class="button button--dark"
+          href="https://maps.app.goo.gl/QA3osbMfJrrSzY3e6"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Open Map
+        </a>
+      </section>
+    </main>
+
+    <audio
+      id="weddingAudio"
+      src="assets/audio/save_the_date_audio1.mp3"
+      preload="auto"
+      autoplay
+      loop
+      playsinline
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
