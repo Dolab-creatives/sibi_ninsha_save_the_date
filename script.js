@@ -46,9 +46,9 @@ document.addEventListener("DOMContentLoaded", () => {
       "DTSTAMP:20260730T000000Z",
       "DTSTART:20260802T043000Z",
       "DTEND:20260802T083000Z",
-      "SUMMARY:Sibi Sheril and Ninsha Wedding",
+      "SUMMARY:Sibi and Ninsha Wedding",
       "LOCATION:P V R Metro Grand Convention Center",
-      "DESCRIPTION:Save the date for the wedding celebration of Sibi Sheril and Ninsha.",
+      "DESCRIPTION:Save the date for the wedding celebration of Sibi and Ninsha.",
       "END:VEVENT",
       "END:VCALENDAR",
     ].join("\r\n");
